@@ -1,6 +1,6 @@
 # Capa do Meu Álbum
 
-Uma atividade de autoconhecimento apresentada como a capa de um álbum imaginário de **CoffeeZ**, com o título **“Buscando sempre o melhor resultado”**.
+Uma atividade de autoconhecimento apresentada como a capa de um álbum meu (**CoffeeZ**), com o título **“Buscando sempre o melhor resultado”**.
 
 ![Capa do álbum “Buscando sempre o melhor resultado”](capa-album.jpg)
 
